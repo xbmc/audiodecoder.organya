@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2022-09-08 09:14+0000\n"
+"PO-Revision-Date: 2026-12-12 12:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-audio-decodersencoders/audiodecoder-organya/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.14\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Organya Audio Decoder"
@@ -23,7 +23,7 @@ msgstr "Descodificador d'àudio Organya"
 
 msgctxt "Addon Description"
 msgid "Organya is a music format used in \"Cave Story\", created by the Japanese programmer \"Pixel\". As well as being used in the original game, there is a large and active Cave Story fan community which creates music in this format, both for standalone to play and for use in mods for the game.[CR][CR]This addon allows playing of .ORG files for this format."
-msgstr ""
+msgstr "L'Organya és un format musical utilitzat a «Cave Story», creat pel programador japonès «Pixel». A més d'utilitzar-se al joc original, hi ha una comunitat de fans de Cave Story gran i activa que crea música en aquest format, tant per reproduir-la de manera independent com per utilitzar-la en mods del joc.[CR][CR]Aquest complement permet reproduir fitxers .ORG d'aquest format."
 
 # [Consistency] Make terms, settings names, brands and other minutiae, consistent throughout file.
 # [Capitalization] Avoid capitalizing every second word. See http://grammarist.com/capitalization/
@@ -34,19 +34,19 @@ msgstr ""
 # For example, "Press \"OK\" for \"All seasons\"" instead of "Press OK for All seasons" after first word.
 msgctxt "#30000"
 msgid "Loop indefinitely"
-msgstr ""
+msgstr "Repeteix indefinidament"
 
 msgctxt "#30001"
 msgid "When enabled, plays either infinite or repeats with the following setting."
-msgstr ""
+msgstr "Quan està habilitat, reprodueix indefinidament o repeteix segons l'opció següent."
 
 msgctxt "#30002"
 msgid "Loop count"
-msgstr ""
+msgstr "Nombre de repeticions"
 
 msgctxt "#30003"
 msgid "The number of repetitions or as infinite."
-msgstr ""
+msgstr "El nombre de repeticions, o infinit."
 
 msgctxt "#30004"
 msgid "Infinity"
@@ -54,8 +54,8 @@ msgstr "Infinit"
 
 msgctxt "#30005"
 msgid "Fade time (ms)"
-msgstr ""
+msgstr "Temps d'esvaïment (ms)"
 
 msgctxt "#30006"
 msgid "Time at the end to reduce the volume."
-msgstr ""
+msgstr "Temps al final durant el qual es redueix el volum."
